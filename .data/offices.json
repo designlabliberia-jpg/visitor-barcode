@@ -1,0 +1,30 @@
+[
+  {
+    "id": "f43ec2df-9de8-4f78-850d-68098d5cdf17",
+    "name": "ommunications",
+    "code": "OMM8042",
+    "visitors": [
+      {
+        "id": "75818a68-9d6e-4790-a31b-b95d63bc14f1",
+        "visitorName": "Paul Davids",
+        "officeId": "f43ec2df-9de8-4f78-850d-68098d5cdf17",
+        "checkInTime": "2026-07-06T23:47:46.856Z",
+        "checkedOut": false
+      },
+      {
+        "id": "0e7ff373-da78-4fa0-9b4c-af1e6371280d",
+        "visitorName": "David Dahn",
+        "officeId": "f43ec2df-9de8-4f78-850d-68098d5cdf17",
+        "checkInTime": "2026-07-06T23:52:24.832Z",
+        "checkedOut": false
+      },
+      {
+        "id": "55c7c5fd-35f2-45d1-9c87-f8e8482f02d6",
+        "visitorName": "Momo Samuel",
+        "officeId": "f43ec2df-9de8-4f78-850d-68098d5cdf17",
+        "checkInTime": "2026-07-06T23:53:03.465Z",
+        "checkedOut": true
+      }
+    ]
+  }
+]
